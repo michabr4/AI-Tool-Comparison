@@ -1,7 +1,9 @@
 # Helix — mobile quick reference
 
-**Open this file on GitHub:**  
-https://github.com/michabr4/helix/blob/main/docs/MOBILE_QUICK_REFERENCE.md
+**Open this file on GitHub (correct link):**  
+https://github.com/michabr4/AI-Tool-Comparison/blob/main/HELIX_MOBILE_QUICK_REFERENCE.md
+
+(Do **not** use `michabr4/helix` — that file is not in the helix repo yet.)
 
 ---
 
